@@ -71,8 +71,8 @@ Electric bikes are the most used type in both groups (66.5% of casual rides and 
 
 ## Key Findings
 
-- **When they ride:** members follow weekday commuting peaks, while casual riders ride mostly on weekend afternoons and during the summer months.
-- **How long they ride:** casual riders take longer and more variable trips, with a much higher share of rides over 30 minutes.
+- **Daily and weekly pattern:** members follow weekday commuting peaks, while casual riders ride mostly on weekend afternoons and during the summer months.
+- **Ride duration:** casual riders take longer and more variable trips, with a much higher share of rides over 30 minutes.
 - **Seasonality:** casual ridership drops sharply in winter, much more than member ridership.
 - **Bike type:** it is not a differentiating factor between the two groups.
 
